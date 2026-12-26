@@ -5,25 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AISYAH | Mobile Programming e-Portfolio</title>
 <meta name="description" content="e-Portfolio of Aisyah for TM2213 Mobile Programming.">
-<!--
-  ================================================================
-  HOW TO FILL IN THIS TEMPLATE
-  1. Ctrl+F for "[" and replace every [PLACEHOLDER] with your own content.
-  2. Videos: paste your normal YouTube link into data-youtube="..."
-     (watch?v=, youtu.be/, /shorts/ all work — converted to /embed/ automatically).
-  3. SDG colour: change --accent and --accent-2 in :root below.
-  ================================================================
--->
+  
 <style>
-  /* ---------- SDG THEME: change these two colours ----------
-     SDG 2/13/15 green :  #059669  #0891b2
-     SDG 6/14 blue     :  #0284c7  #6366f1
-     SDG 3 health      :  #16a34a  #65a30d
-     SDG 4 education   :  #e11d48  #ea580c
-     SDG 7 energy      :  #d97706  #ea580c
-     SDG 11 cities     :  #ea580c  #db2777
-     SDG 12 consumption:  #b45309  #4d7c0f
-  ----------------------------------------------------------- */
+
   :root {
     --accent: #059669;
     --accent-2: #0891b2;
@@ -58,7 +42,6 @@
     background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent;
   }
 
-  /* Subtle grid + noise background */
   body::before {
     content: ""; position: fixed; inset: 0; z-index: 0; pointer-events: none;
     background-image:
@@ -424,6 +407,8 @@
   .lab-text h3 { font-size: 1.3rem; margin: 0.75rem 0 0.3rem; }
   .lab-text .desc { font-size: 0.95rem; }
   .lab-text .quote { margin-top: 1.4rem; box-shadow: none; background: var(--bg); }
+  .lab-text .quote { margin-bottom: 1.25rem; }
+  .lab-text .btn { align-self: flex-start; margin-top: auto; padding: 0.65rem 1.15rem; font-size: 0.9rem; }
 
   .projects { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 1.75rem; }
   .project { display: flex !important; flex-direction: column; }
@@ -440,7 +425,7 @@
 
 <header class="site-header">
   <nav aria-label="Main navigation">
-    <a href="#home" class="brand"><span class="grad-text">●</span> [YOUR NAME]</a>
+    <a href="#home" class="brand"><span class="grad-text">●</span> AISYAH</a>
     <button class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">☰</button>
     <ul class="nav-links" id="nav-links">
       <li><a href="#home">Home</a></li>
@@ -466,7 +451,7 @@
         <div class="badge reveal"><span class="pulse"></span>TM2213 · Mobile Programming</div>
         <h1 class="reveal d1">Hi, I'm<br><span class="grad-text">AISYAH</span></h1>
         <p class="role reveal d2"><b>Android Developer</b> in the making · SmartBill</p>
-        <p class="intro reveal d2">[WRITE YOUR INTRO — 2–3 sentences about who you are and what you built in this course.]</p>
+        <p class="intro reveal d2">Hi, I'm Aisyah (A211588), a Network Technology student taking Mobile Programming at UKM. Throughout this course, I built SmartBill, an Android app made with Kotlin and Jetpack Compose that helps users manage their electricity bills and save energy. This e-Portfolio shows how the app grew lab by lab, from a single screen to a multi-screen app with Material Design, navigation, a ViewModel and a Room database.</p>
         <div class="hero-cta reveal d3">
           <a href="#projects" class="btn btn-primary">See my projects →</a>
           <a href="#labs" class="btn btn-ghost">Browse labs</a>
@@ -481,17 +466,17 @@
       <aside class="profile-card reveal d2" aria-label="Student details">
         <div class="avatar-wrap">
           <!-- Optional: put your photo URL here (or ./photo.jpg uploaded to the repo). If left as-is, your initial is shown instead. -->
-          <img class="avatar" src="[PROFILE PHOTO URL]" alt="Profile photo of [YOUR NAME]">
+          <img class="avatar" src="aisyah.jpg" alt="Profile photo of Aisyah">
           <div class="avatar-fallback" aria-hidden="true">?</div>
         </div>
-        <div class="info-row"><span>Name</span><span>[YOUR NAME]</span></div>
-        <div class="info-row"><span>Matric No.</span><span>[YOUR MATRIC]</span></div>
-        <div class="info-row"><span>Programme</span><span>[YOUR PROGRAMME]</span></div>
-        <div class="info-row"><span>Instructor</span><span>[INSTRUCTOR NAME]</span></div>
+        <div class="info-row"><span>Name</span><span>AISYAH BINTI AMBO</span></div>
+        <div class="info-row"><span>Matric No.</span><span>A211588</span></div>
+        <div class="info-row"><span>Programme</span><span>NETWORK TECHNOLOGY</span></div>
+        <div class="info-row"><span>Instructor</span><span>DR MOHAMAD NORIZAL BIN ABDULLAH</span></div>
         <div class="sdg">
           <div class="sdg-label">My SDG focus</div>
-          <strong>[SDG NUMBER + NAME, e.g. SDG 2: Zero Hunger]</strong>
-          <p>[ONE-LINE STATEMENT on why this SDG matters to you.]</p>
+          <strong>SDG 7: Affordable and Clean Energy</strong>
+          <p>I want to help people manage their electricity bills and use energy more wisely.</p>
         </div>
       </aside>
     </div>
@@ -512,65 +497,85 @@
         <article class="lab reveal">
           <div class="lab-media">
             <span class="lab-num" aria-hidden="true">01</span>
-            <div class="video-frame"><div class="video" data-youtube="[LAB 1 YOUTUBE LINK]" data-title="Lab 1: User Interface demo video"></div></div>
+            <div class="video-frame"><div class="video" data-youtube="https://youtu.be/Zdtlh8MVVrI?si=4L7TBryhcvlg7ebw" data-title="Lab 1: User Interface demo video"></div></div>
           </div>
           <div class="lab-text">
             <span class="chip">Lab 1</span>
             <h3>User Interface</h3>
             <p class="desc">Building layouts and screens with Jetpack Compose components.</p>
-            <div class="quote"><b>Reflection</b>[LAB 1 REFLECTION — 2–3 SENTENCES]</div>
+            <div class="quote"><b>Reflection</b>I learned how composables are combined to build a screen, and how modifiers control padding, size and alignment. Previews let me check the layout quickly without running the app.</div>
+            <a class="btn btn-ghost" href="[LAB 1 GITHUB LINK]" target="_blank" rel="noopener noreferrer" aria-label="View Lab 1 source code on GitHub">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              View on GitHub
+            </a>
           </div>
         </article>
 
         <article class="lab reveal">
           <div class="lab-media">
             <span class="lab-num" aria-hidden="true">02</span>
-            <div class="video-frame"><div class="video" data-youtube="[LAB 2 YOUTUBE LINK]" data-title="Lab 2: Interaction demo video"></div></div>
+            <div class="video-frame"><div class="video" data-youtube="https://youtu.be/9a7UymhAfiQ?si=hGSqCN0HMeQvlRMl" data-title="Lab 2: Interaction demo video"></div></div>
           </div>
           <div class="lab-text">
             <span class="chip">Lab 2</span>
             <h3>Interaction</h3>
             <p class="desc">Handling user input, state and events so the app responds to the user.</p>
-            <div class="quote"><b>Reflection</b>[LAB 2 REFLECTION — 2–3 SENTENCES]</div>
+            <div class="quote"><b>Reflection</b>I learned how state with remember and mutableStateOf makes the UI update automatically when data changes. The tricky part was understanding recomposition and why the value resets without remember.</div>
+            <a class="btn btn-ghost" href="[LAB 2 GITHUB LINK]" target="_blank" rel="noopener noreferrer" aria-label="View Lab 2 source code on GitHub">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              View on GitHub
+            </a>
           </div>
         </article>
 
         <article class="lab reveal">
           <div class="lab-media">
             <span class="lab-num" aria-hidden="true">03</span>
-            <div class="video-frame"><div class="video" data-youtube="[LAB 3 YOUTUBE LINK]" data-title="Lab 3: Material Design demo video"></div></div>
+            <div class="video-frame"><div class="video" data-youtube="https://youtu.be/evR1PDq4KYM?si=gE-EwJBRliQ4f0Nm" data-title="Lab 3: Material Design demo video"></div></div>
           </div>
           <div class="lab-text">
             <span class="chip">Lab 3</span>
             <h3>Material Design</h3>
             <p class="desc">Applying Material 3 theming, colour, typography and components.</p>
-            <div class="quote"><b>Reflection</b>[LAB 3 REFLECTION — 2–3 SENTENCES]</div>
+            <div class="quote"><b>Reflection</b>I learned that using colour roles like primary and onPrimary, instead of fixed colours, keeps the design consistent and makes dark mode work automatically. The hardest part was picking the right colour role for each component, and the light and dar previews helped me check that everything stayed readable.</div>
+            <a class="btn btn-ghost" href="[LAB 3 GITHUB LINK]" target="_blank" rel="noopener noreferrer" aria-label="View Lab 3 source code on GitHub">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              View on GitHub
+            </a>
           </div>
         </article>
 
         <article class="lab reveal">
           <div class="lab-media">
             <span class="lab-num" aria-hidden="true">04</span>
-            <div class="video-frame"><div class="video" data-youtube="[LAB 4 YOUTUBE LINK]" data-title="Lab 4: Navigation demo video"></div></div>
+            <div class="video-frame"><div class="video" data-youtube="https://youtu.be/otI48EKrmoQ?si=IeWJISqv74RAl5oK" data-title="Lab 4: Navigation demo video"></div></div>
           </div>
           <div class="lab-text">
             <span class="chip">Lab 4</span>
             <h3>Navigation</h3>
             <p class="desc">Moving between screens and passing data with Navigation Compose.</p>
-            <div class="quote"><b>Reflection</b>[LAB 4 REFLECTION — 2–3 SENTENCES]</div>
+            <div class="quote"><b>Reflection</b>I learned that keeping data in a ViewModel lets all screens share it and stops it being lost when the phone rotates. I also learned how the back stack and popUpTo decide where the Back Button goes.</div>
+            <a class="btn btn-ghost" href="[LAB 4 GITHUB LINK]" target="_blank" rel="noopener noreferrer" aria-label="View Lab 4 source code on GitHub">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              View on GitHub
+            </a>
           </div>
         </article>
 
         <article class="lab reveal">
           <div class="lab-media">
             <span class="lab-num" aria-hidden="true">05</span>
-            <div class="video-frame"><div class="video" data-youtube="[LAB 5 YOUTUBE LINK]" data-title="Lab 5: Room database demo video"></div></div>
+            <div class="video-frame"><div class="video" data-youtube="https://youtu.be/UHCipQW0IrM?si=27ULXB0Iajo5QTrS" data-title="Lab 5: Room database demo video"></div></div>
           </div>
           <div class="lab-text">
             <span class="chip">Lab 5</span>
             <h3>Room Database</h3>
             <p class="desc">Storing and retrieving data locally with Room, DAOs and entities.</p>
-            <div class="quote"><b>Reflection</b>[LAB 5 REFLECTION — 2–3 SENTENCES]</div>
+            <div class="quote"><b>Reflection</b>I learned that keeping data in a ViewModel lets all screens share it and stops it being lost when the phone rotates. I also learned how the back stack and popUpTo decide where the Back button goes.</div>
+            <a class="btn btn-ghost" href="[LAB 5 GITHUB LINK]" target="_blank" rel="noopener noreferrer" aria-label="View Lab 5 source code on GitHub">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              View on GitHub
+            </a>
           </div>
         </article>
 
@@ -591,7 +596,7 @@
 
         <article class="project reveal">
           <div class="project-media">
-            <div class="video-frame"><div class="video" data-youtube="[PROJECT 1 YOUTUBE VSR LINK]" data-title="Project 1 video presentation"></div></div>
+            <div class="video-frame"><div class="video" data-youtube="https://youtu.be/7srvFIgQTVU?si=HvEQao4WnPqQGce7" data-title="Project 1 video presentation"></div></div>
           </div>
           <div class="project-body">
             <div class="project-tag"><span>Project 1</span><span>Navigation</span><span>Working Features</span></div>
@@ -607,7 +612,7 @@
 
         <article class="project reveal">
           <div class="project-media">
-            <div class="video-frame"><div class="video" data-youtube="[PROJECT 2 YOUTUBE VSR LINK]" data-title="Project 2 video presentation"></div></div>
+            <div class="video-frame"><div class="video" data-youtube="https://youtu.be/YMK1NWz7LsY?si=dv-n3GjXs9fC2uA1" data-title="Project 2 video presentation"></div></div>
           </div>
           <div class="project-body">
             <div class="project-tag"><span>Project 2</span><span>Room</span><span>API</span><span>Sensors</span><span>Cloud</span></div>
@@ -635,7 +640,7 @@
       <figure class="big-quote reveal">
         <span class="mark grad-text" aria-hidden="true">“</span>
         <p>[REFLECTION & LEARNING JOURNEY — 3–4 sentences about how you grew from Lab 1 to Project 2.]</p>
-        <figcaption class="sign">— <b>[YOUR NAME]</b>, [YOUR PROGRAMME]</figcaption>
+        <figcaption class="sign">— <b>AISYAH</b>, NETWORK TECHNOLOGY</figcaption>
       </figure>
     </div>
   </section>
@@ -691,7 +696,7 @@
   <div class="container footer-inner">
     <div>
       <div class="footer-name grad-text">[YOUR NAME]</div>
-      <p>Matric No: [YOUR MATRIC] · © <span id="year">2026</span> · TK2323 / TM2213 Mobile Programming, UKM</p>
+      <p>Matric No: A211588 · © <span id="year">2026</span> · TM2213 Mobile Programming, UKM</p>
     </div>
     <a href="#home" class="to-top" aria-label="Back to top">↑</a>
   </div>
