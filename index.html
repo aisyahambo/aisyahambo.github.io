@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AISYAH | Mobile Programming e-Portfolio</title>
+<title>Aisyah | Mobile Programming e-Portfolio</title>
 <meta name="description" content="e-Portfolio of Aisyah for TM2213 Mobile Programming.">
   
 <style>
@@ -417,6 +417,11 @@
   .project h3 { font-size: 1.6rem; }
   .project .btn { margin-top: auto; }
   .project-body > div:last-of-type { margin-bottom: 0.75rem; }
+    /* ---------- Screenshots ---------- */
+  .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin-top: 1rem; }
+  .shots.one { grid-template-columns: 1fr; }
+  .shots.three { grid-template-columns: repeat(3, 1fr); }
+  .shots img { width: 100%; max-height: 280px; object-fit: contain; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); padding: 0.4rem; }
 </style>
 </head>
 <body>
@@ -451,7 +456,7 @@
         <div class="badge reveal"><span class="pulse"></span>TM2213 · Mobile Programming</div>
         <h1 class="reveal d1">Hi, I'm<br><span class="grad-text">Aisyah</span></h1>
         <p class="role reveal d2"><b>Android Developer</b> in the making · SmartBill</p>
-        <p class="intro reveal d2">Hi, I'm Aisyah (A211588), a Network Technology student taking Mobile Programming at UKM. Throughout this course, I built SmartBill, an Android app made with Kotlin and Jetpack Compose that helps users manage their electricity bills and save energy. This e-Portfolio shows how the app grew lab by lab, from a single screen to a multi-screen app with Material Design, navigation, a ViewModel and a Room database.</p>
+        <p class="intro reveal d2">Hi, I'm Aisyah (A211588), a Network Technology student taking Mobile Programming at UKM. Throughout this course, I built SmartBill, an Android app made with Kotlin and Jetpack Compose that helps users manage their electricity bills and save energy. It grew lab by lab, from a single screen to a 7-screen app with a Room database, a live weather API, the GPS sensor and Firebase. My learning goal is to build Android apps that work with real data, both offline and online, and solve real problems.</p>
         <div class="hero-cta reveal d3">
           <a href="#projects" class="btn btn-primary">See my projects →</a>
           <a href="#labs" class="btn btn-ghost">Browse labs</a>
@@ -502,6 +507,9 @@
             <span class="chip">Lab 1</span>
             <h3>User Interface</h3>
             <p class="desc">Building layouts and screens with Jetpack Compose components.</p>
+            <div class="shots one">
+              <img src="images/lab1-1.png" alt="Lab 1 screenshot">
+            </div>
             <div class="quote"><b>Reflection</b>I learned how composables are combined to build a screen, and how modifiers control padding, size and alignment. Previews let me check the layout quickly without running the app.</div>
             <a class="btn btn-ghost" href="https://github.com/aisyahambo/Lab-1.git" target="_blank" rel="noopener noreferrer" aria-label="View Lab 1 source code on GitHub">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -519,6 +527,10 @@
             <span class="chip">Lab 2</span>
             <h3>Interaction</h3>
             <p class="desc">Handling user input, state and events so the app responds to the user.</p>
+            <div class="shots">
+              <img src="images/lab2-1.png" alt="Lab 2 screenshot 1">
+              <img src="images/lab2-2.png" alt="Lab 2 screenshot 2">
+            </div>
             <div class="quote"><b>Reflection</b>I learned how state with remember and mutableStateOf makes the UI update automatically when data changes. The tricky part was understanding recomposition and why the value resets without remember.</div>
             <a class="btn btn-ghost" href="https://github.com/aisyahambo/Lab-2.git" target="_blank" rel="noopener noreferrer" aria-label="View Lab 2 source code on GitHub">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -536,6 +548,10 @@
             <span class="chip">Lab 3</span>
             <h3>Material Design</h3>
             <p class="desc">Applying Material 3 theming, colour, typography and components.</p>
+            <div class="shots">
+              <img src="images/lab3-1.png" alt="Lab 3 screenshot 1">
+              <img src="images/lab3-2.png" alt="Lab 3 screenshot 2">
+            </div>
             <div class="quote"><b>Reflection</b>I learned that using colour roles like primary and onPrimary, instead of fixed colours, keeps the design consistent and makes dark mode work automatically. The hardest part was picking the right colour role for each component, and the light and dark previews helped me check that everything stayed readable.</div>
             <a class="btn btn-ghost" href="https://github.com/aisyahambo/Lab-3.git" target="_blank" rel="noopener noreferrer" aria-label="View Lab 3 source code on GitHub">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -553,6 +569,10 @@
             <span class="chip">Lab 4</span>
             <h3>Navigation</h3>
             <p class="desc">Moving between screens and passing data with Navigation Compose.</p>
+            <div class="shots">
+              <img src="images/lab4-1.png" alt="Lab 4 screenshot 1">
+              <img src="images/lab4-2.png" alt="Lab 4 screenshot 2">
+            </div>
             <div class="quote"><b>Reflection</b>I learned that keeping data in a ViewModel lets all screens share it and stops it being lost when the phone rotates. I also learned how the back stack and popUpTo decide where the Back Button goes.</div>
             <a class="btn btn-ghost" href="https://github.com/aisyahambo/Lab-4.git" target="_blank" rel="noopener noreferrer" aria-label="View Lab 4 source code on GitHub">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -570,6 +590,10 @@
             <span class="chip">Lab 5</span>
             <h3>Room Database</h3>
             <p class="desc">Storing and retrieving data locally with Room, DAOs and entities.</p>
+            <div class="shots">
+              <img src="images/lab5-1.png" alt="Lab 5 screenshot 1">
+              <img src="images/lab5-2.png" alt="Lab 5 screenshot 2">
+            </div>
             <div class="quote"><b>Reflection</b>I learned how Room saves data permanently using an Entity, a DAO and a Database, so my data stays even after closing the app. The Repository connects the ViewModel to the DAO, and Database Inspector helped me check that my data was really saved.</div>
             <a class="btn btn-ghost" href="https://github.com/aisyahambo/Lab-5.git" target="_blank" rel="noopener noreferrer" aria-label="View Lab 5 source code on GitHub">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -601,6 +625,11 @@
             <div class="project-tag"><span>Project 1</span><span>Navigation</span><span>Working Features</span></div>
             <h3>SmartBill</h3>
             <div><div class="field-label">The problem</div><p>Many households only notice how much electricity they use when the bill arrives, and by then it is too late to save. SmartBill lets users record and track their electricity usage and bills, so they can spot high usage early and manage their spending.</p></div>
+            <div class="shots three">
+              <img src="images/p1-1.png" alt="Project 1 screenshot 1">
+              <img src="images/p1-2.png" alt="Project 1 screenshot 2">
+              <img src="images/p1-3.png" alt="Project 1 screenshot 3">
+            </div>
             <div><div class="field-label">Lessons learned</div><p>Planning all the screens and the shared ViewModel before coding saved me a lot of time. I learned that keeping the app's data in one ViewModel makes sure every screen always shows the same, up-to-date bill information.</p></div>
             <a class="btn btn-ghost" href="https://github.com/aisyahambo/Project-1.git" target="_blank" rel="noopener noreferrer" aria-label="View Project 1 source code on GitHub">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -617,6 +646,11 @@
             <div class="project-tag"><span>Project 2</span><span>Room</span><span>API</span><span>Sensors</span><span>Cloud</span></div>
             <h3>SmartBill</h3>
             <div><div class="field-label">The problem</div><p>Tracking bills alone is not enough if users lose their data or do not know how to reduce their usage. SmartBill now saves bill history offline with Room, shares users' bills on a Community Board through Firebase Firestore, shows live weather and solar data from the Open-Meteo API, and uses the GPS/location sensor to load the weather for the user's current location, with energy-saving tips based on the temperature.</p></div>
+            <div class="shots three">
+              <img src="images/p2-1.png" alt="Project 2 screenshot 1">
+              <img src="images/p2-2.png" alt="Project 2 screenshot 2">
+              <img src="images/p2-3.png" alt="Project 2 screenshot 3">
+            </div>
             <div><div class="field-label">Lessons learned</div><p>Combining Room, Firebase Firestore, the Open-Meteo API and the GPS sensor taught me how different data sources fit into one MVVM architecture, with a repository for each and one ViewModel connecting them. The hardest parts were the emulator's lack of internet ("Unable to resolve host") and the GPS returning null until I used high-accuracy location. Because I had handled loading and error states with try/catch, the app showed clear messages instead of crashing, and that taught me to plan for things going wrong.</p></div>
             <a class="btn btn-ghost" href="https://github.com/aisyahambo/Project-2.git" target="_blank" rel="noopener noreferrer" aria-label="View Project 2 source code on GitHub">
               <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
@@ -638,7 +672,7 @@
       </div>
       <figure class="big-quote reveal">
         <span class="mark grad-text" aria-hidden="true">“</span>
-        <p>In Lab 1 I could only place text and images on one screen, but by Project 2 I had built a multi-screen app that saves data, connects to the cloud and uses live data from the internet. Each lab added one new skill, so the progress felt manageable. Building SmartBill also made me realise that a simple app can help people use energy more wisely, which is what SDG 7 is about.</p>
+        <p>In Lab 1 I could only place text and images on one screen, but by Project 2 I had built a 7-screen app that saves data offline, connects to the cloud, uses live data from the internet and reads the GPS sensor. Each lab added one new skill, so the progress felt manageable. The biggest challenges were understanding recomposition in Lab 2, and later fixing build errors and an emulator with no internet in Project 2. They taught me to read error messages carefully and test step by step. Building SmartBill also made me realise that a simple app can help people understand their electricity use and save energy, which is what SDG 7 is about.</p>
         <figcaption class="sign">— <b>AISYAH</b>, NETWORK TECHNOLOGY</figcaption>
       </figure>
     </div>
@@ -660,6 +694,10 @@
         <li>ViewModel</li>
         <li>Retrofit</li>
         <li>Firebase Firestore</li>
+        <li>GPS / Location (Play Services)</li>
+        <li>Coroutines &amp; StateFlow</li>
+        <li>Android Studio</li>
+        <li>Git &amp; GitHub</li>
       </ul>
     </div>
   </section>
